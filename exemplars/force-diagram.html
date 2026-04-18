@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sample force diagram · Aerofoil + 4 forces · Y8 Tech</title>
+<meta name="description" content="A sample labelled aerofoil force diagram for the Y8 Technology What Will Give You Wings unit.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header-inner">
+    <a href="../index.html" class="site-brand"><span class="emoji">🛩️</span>Y8 Tech · What Will Give You Wings</a>
+    <nav class="site-nav">
+      <a href="../index.html">Home</a>
+      <a href="../term2.html" aria-current="page">Term 2</a>
+      <a href="../assessment.html">Assessment</a>
+    </nav>
+  </div>
+</header>
+
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="../index.html">Home</a><span class="sep">›</span>
+  <a href="../term2.html">Term 2</a><span class="sep">›</span>
+  <span>Exemplar · Force diagram</span>
+</nav>
+
+<main class="container">
+  <div class="callout info">
+    <strong>This is an exemplar.</strong> The diagram below shows the four forces of flight acting on a glider aerofoil. Use this layout as a reference for your own labelled diagrams in L01, L03 and in your folio justification.
+  </div>
+
+  <h1>The four forces of flight</h1>
+  <p>Every flying object — paper plane, balsa glider, jumbo jet — has the same four forces acting on it. Your job as a designer is to balance them.</p>
+
+  <figure class="force-figure">
+    <svg viewBox="0 0 640 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Aerofoil with labelled lift, weight, thrust and drag arrows and Bernoulli flow lines">
+      <!-- sky background -->
+      <rect x="0" y="0" width="640" height="380" fill="#f0f9ff"/>
+      <!-- ground hint -->
+      <rect x="0" y="340" width="640" height="40" fill="#ecfdf5"/>
+      <!-- streamlines top -->
+      <g stroke="#0EA5E9" stroke-width="1.2" fill="none" opacity="0.8">
+        <path d="M 40 100 Q 200 70 320 120 Q 440 160 600 130"/>
+        <path d="M 40 130 Q 200 95 320 150 Q 440 185 600 160"/>
+        <path d="M 40 160 Q 200 130 320 180 Q 440 210 600 195"/>
+      </g>
+      <!-- streamlines below -->
+      <g stroke="#0EA5E9" stroke-width="1.2" fill="none" opacity="0.7">
+        <path d="M 40 220 Q 200 225 320 230 Q 440 235 600 238"/>
+        <path d="M 40 250 Q 200 252 320 255 Q 440 258 600 260"/>
+        <path d="M 40 280 Q 200 282 320 285 Q 440 288 600 290"/>
+      </g>
+      <!-- aerofoil -->
+      <path d="M 180 215 Q 260 165 380 190 Q 460 208 500 220 Q 420 232 300 228 Q 220 224 180 215 Z"
+            fill="#fef3c7" stroke="#1F3A68" stroke-width="2"/>
+      <!-- aerofoil chord line -->
+      <line x1="180" y1="215" x2="500" y2="220" stroke="#1F3A68" stroke-dasharray="3,3" stroke-width="1"/>
+
+      <!-- LIFT arrow (up) -->
+      <g stroke="#10B981" stroke-width="4" fill="#10B981">
+        <line x1="340" y1="195" x2="340" y2="55" />
+        <polygon points="340,45 330,65 350,65"/>
+      </g>
+      <text x="355" y="85" font-size="20" font-weight="700" fill="#047857">LIFT</text>
+      <text x="355" y="105" font-size="12" fill="#047857">(up, from wing shape + airflow)</text>
+
+      <!-- WEIGHT arrow (down) -->
+      <g stroke="#1F3A68" stroke-width="4" fill="#1F3A68">
+        <line x1="340" y1="220" x2="340" y2="345" />
+        <polygon points="340,355 330,335 350,335"/>
+      </g>
+      <text x="355" y="310" font-size="20" font-weight="700" fill="#1F3A68">WEIGHT</text>
+      <text x="355" y="328" font-size="12" fill="#1F3A68">(down, from gravity on mass)</text>
+
+      <!-- THRUST arrow (left to right, from tail end pointing forward) -->
+      <g stroke="#F59E0B" stroke-width="4" fill="#F59E0B">
+        <line x1="90" y1="215" x2="175" y2="215" />
+        <polygon points="185,215 165,205 165,225"/>
+      </g>
+      <text x="55" y="205" font-size="20" font-weight="700" fill="#b45309">THRUST</text>
+      <text x="30" y="250" font-size="12" fill="#b45309">(forward, from throw /</text>
+      <text x="30" y="264" font-size="12" fill="#b45309">engine / gravity in a dive)</text>
+
+      <!-- DRAG arrow (right to left, from leading edge pointing backward) -->
+      <g stroke="#F97316" stroke-width="4" fill="#F97316">
+        <line x1="595" y1="215" x2="510" y2="215" />
+        <polygon points="500,215 520,205 520,225"/>
+      </g>
+      <text x="540" y="205" font-size="20" font-weight="700" fill="#c2410c">DRAG</text>
+      <text x="525" y="250" font-size="12" fill="#c2410c">(backward, friction</text>
+      <text x="525" y="264" font-size="12" fill="#c2410c">and air resistance)</text>
+
+      <!-- angle of attack marker -->
+      <path d="M 500 220 A 18 18 0 0 1 500 230" fill="none" stroke="#8b5cf6" stroke-width="1.5"/>
+      <text x="505" y="238" font-size="10" fill="#5b21b6">α = angle of attack</text>
+
+      <!-- direction-of-flight label -->
+      <text x="80" y="340" font-size="12" fill="#0f766e">← direction of flight</text>
+    </svg>
+    <figcaption>A glider in steady flight. Streamlines (blue) speed up over the curved upper surface → lower pressure above → lift.</figcaption>
+  </figure>
+
+  <div class="grid grid-2">
+    <div class="card force-card force-lift">
+      <h3>Lift</h3>
+      <p><strong>Direction:</strong> perpendicular to airflow (roughly up).</p>
+      <p><strong>Source:</strong> curved upper aerofoil surface + angle of attack. Air travels further and faster over the top → lower pressure above → wing is pushed up. This is Bernoulli's principle in action.</p>
+      <p><strong>Design lever:</strong> wing area, wing shape, aspect ratio, angle of attack.</p>
+    </div>
+    <div class="card force-card force-weight">
+      <h3>Weight</h3>
+      <p><strong>Direction:</strong> straight down (gravity).</p>
+      <p><strong>Source:</strong> the Earth pulling on the glider's mass. <em>W = m × g</em>, where <em>g ≈ 9.8 m/s²</em>.</p>
+      <p><strong>Design lever:</strong> use light materials (balsa), remove unnecessary material, keep structure thin.</p>
+    </div>
+    <div class="card force-card force-thrust">
+      <h3>Thrust</h3>
+      <p><strong>Direction:</strong> forward, along the flight path.</p>
+      <p><strong>Source:</strong> for a glider, thrust comes from the initial <em>throw</em> or from a shallow dive that trades height for forward speed.</p>
+      <p><strong>Design lever:</strong> smooth launch technique, balanced centre of gravity so the glider converts initial energy efficiently.</p>
+    </div>
+    <div class="card force-card force-drag">
+      <h3>Drag</h3>
+      <p><strong>Direction:</strong> backward, opposite to motion.</p>
+      <p><strong>Source:</strong> air resistance. Form drag from the shape, skin-friction drag from the surface, induced drag from lift generation.</p>
+      <p><strong>Design lever:</strong> streamline the fuselage, sand wings smooth, avoid square edges, keep wings thin.</p>
+    </div>
+  </div>
+
+  <h2>Balanced flight</h2>
+  <p>In steady level glide: <strong>lift ≈ weight</strong> and <strong>thrust ≈ drag</strong>. If lift &gt; weight, the glider climbs; if drag &gt; thrust, it slows and descends. The <em>glide ratio</em> (horizontal distance ÷ height lost) is the best single number that tells you how well those forces are balanced.</p>
+
+  <div class="callout warn">
+    <strong>For your folio:</strong> include a diagram like this one (labelled, with arrows of appropriate length) in your Part A design justification. Explain each force in relation to <em>your</em> glider's specific shape and mass.
+  </div>
+
+</main>
+<footer class="site-footer">
+  <p><strong>Year 8 Technology · Term 2 2026 · What Will Give You Wings</strong></p>
+  <p>Arthur Phillip High School · Ms Yunshu Gao</p>
+  <p>Aligned to <a href="https://educationstandards.nsw.edu.au/wps/portal/nesa/k-10/learning-areas/technologies/technology-mandatory-7-8-2023" target="_blank" rel="noopener">NSW NESA Technology Mandatory 7-8 Syllabus (2023)</a></p>
+</footer>
+</body>
+</html>
